@@ -46,6 +46,7 @@ int main(int argc, char **argv)
     result = mysql_store_result(con); // mysql_store_result returns buffered results from query.
     printf("Number of rows: %ld\n", (long) mysql_num_rows(result));
 
+    // Testing commit to repoleaf
     count = 1;
     while((row = mysql_fetch_row(result)) != NULL) {
         printf("%2d. ", count);
