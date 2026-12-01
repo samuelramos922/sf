@@ -1,0 +1,4 @@
+*.a
+*.o
+*repoleaf*
+compiler_output.txt
